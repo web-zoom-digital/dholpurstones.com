@@ -6,7 +6,7 @@
 
 export const WHATSAPP_NUMBER = "919414945457";
 export const PHONE_PRIMARY = "+91 94149 45457";
-export const PHONE_SECONDARY = "+91 90573 55232";
+export const PHONE_SECONDARY = "+91 94149 45457";
 export const EMAIL = "gargcorporationltd@gmail.com";
 
 export const waLink = (message: string) =>

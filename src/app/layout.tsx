@@ -130,7 +130,7 @@ const jsonLdData = {
         jobTitle: "Managing Director & Mine Owner",
         award: ["Awarded by Govt. of India for sandstone front elevation designs", "Nominated for International Award for Business Excellence"],
       },
-      telephone: ["+91-94149-45457", "+91-90573-55232"],
+      telephone: "+91-94149-45457",
       email: "gargcorporationltd@gmail.com",
       address: {
         "@type": "PostalAddress",
@@ -147,8 +147,7 @@ const jsonLdData = {
         "Hand-carved stone sculptures", "Natural stone export",
       ],
       contactPoint: [
-        { "@type": "ContactPoint", telephone: "+91-94149-45457", contactType: "sales", areaServed: ["IN", "CA", "US", "DE", "NP", "AE", "GB"], availableLanguage: ["English", "Hindi"] },
-        { "@type": "ContactPoint", telephone: "+91-90573-55232", contactType: "customer support", areaServed: ["IN", "CA", "US", "DE", "NP", "AE", "GB"], availableLanguage: ["English", "Hindi"] },
+        { "@type": "ContactPoint", telephone: "+91-94149-45457", contactType: "sales & customer support", areaServed: ["IN", "CA", "US", "DE", "NP", "AE", "GB"], availableLanguage: ["English", "Hindi"] },
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",

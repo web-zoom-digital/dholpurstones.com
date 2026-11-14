@@ -97,7 +97,7 @@ export default function Hero() {
                 <WhatsAppIcon className="h-[18px] w-[18px] fill-current" size={18} />
                 WhatsApp
               </Button>
-              <Button href="tel:+919057355232" variant="outline-light" size="lg" className="w-full sm:w-auto">
+              <Button href="tel:+919414945457" variant="outline-light" size="lg" className="w-full sm:w-auto">
                 <LuPhone className="h-[18px] w-[18px]" />
                 Call Now
               </Button>

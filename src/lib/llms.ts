@@ -1,4 +1,4 @@
-import { categories, projects, EMAIL, PHONE_PRIMARY, PHONE_SECONDARY } from "@/data/catalog";
+import { categories, projects, EMAIL, PHONE_PRIMARY } from "@/data/catalog";
 import { generalFaqs, sandstoneFaqs, marbleFaqs, gardenFaqs, exportFaqs } from "@/data/faqs";
 import { ALL_BLOG_POSTS } from "@/data/blogData";
 import { SITE_URL } from "./site";
@@ -17,7 +17,7 @@ Also searched as: Dholpur stone, Dholpur stones, Dholpur sandstone, Dholpurstone
 - Works & address: B P Garg & Sons, Near RAC line, Mothiyapura Road, Dholpur 328026, Rajasthan, India (26.5492 N, 77.2917 E)
 - Other locations: Sikandra (hand carving), Kishangarh (trading), Canada (overseas office)
 - Services: mining, manufacturing, export, turnkey contracting, custom carving
-- WhatsApp: ${PHONE_PRIMARY} | Phone: ${PHONE_SECONDARY} | Email: ${EMAIL}
+- WhatsApp & Phone: ${PHONE_PRIMARY} | Email: ${EMAIL}
 - Hours: Monday–Saturday, 9 am–7 pm IST
 - How to get a quote: WhatsApp, the enquiry form at ${u("/contact")}, or email with stone, size, finish, quantity and project location
 `;

@@ -27,7 +27,7 @@ export default function FloatingWhatsApp() {
     {
       key: "call",
       label: "Call Us",
-      href: "tel:+919057355232",
+      href: "tel:+919414945457",
       icon: <Phone className="h-6 w-6" />,
       cls: "bg-forest text-gold border border-gold/50",
     },

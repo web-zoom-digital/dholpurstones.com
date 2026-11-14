@@ -12,14 +12,14 @@ import PageHero from "@/components/ui/PageHero";
 import SectionHeader from "@/components/ui/SectionHeader";
 import { Reveal, Stagger, StaggerItem } from "@/components/ui/Reveal";
 import { generalFaqs } from "@/data/faqs";
-import { waLink, EMAIL, PHONE_PRIMARY, PHONE_SECONDARY } from "@/data/catalog";
+import { waLink, EMAIL, PHONE_PRIMARY } from "@/data/catalog";
 import { breadcrumbLd, faqLd, webPageLd } from "@/lib/schema";
 import { LuMail as Mail, LuMapPin as MapPin, LuPhone as Phone, LuClock as Clock } from "react-icons/lu";
 
 export const metadata: Metadata = {
   title: "Contact Dholpurstones – Get a Free Quote for Sandstone, Marble & Stone Work",
   description:
-    "Contact Dholpurstones.com (B P Garg & Sons) in Dholpur, Rajasthan. WhatsApp +91 94149 45457, call +91 90573 55232 or send an enquiry for sandstone, marble, farm house stonework and exports. Mon–Sat, 9 am–7 pm IST.",
+    "Contact Dholpurstones.com (B P Garg & Sons) in Dholpur, Rajasthan. WhatsApp or call +91 94149 45457 or send an enquiry for sandstone, marble, farm house stonework and exports. Mon–Sat, 9 am–7 pm IST.",
   keywords: ["Dholpur stone contact", "Dholpur sandstone supplier phone number", "sandstone manufacturer Dholpur address", "B P Garg & Sons Dholpur"],
   alternates: { canonical: "/contact" },
   openGraph: {
@@ -39,7 +39,7 @@ const cards = [
     note: "Fastest reply",
     green: true,
   },
-  { icon: Phone, label: "Call", value: PHONE_SECONDARY, href: "tel:+919057355232", note: "Mon–Sat, 9 am–7 pm" },
+  { icon: Phone, label: "Call", value: PHONE_PRIMARY, href: "tel:+919414945457", note: "Mon–Sat, 9 am–7 pm" },
   { icon: Mail, label: "Email", value: EMAIL, href: `mailto:${EMAIL}`, note: "For drawings & tenders" },
   {
     icon: MapPin,

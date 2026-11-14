@@ -10,7 +10,7 @@ import {
   LuArrowRight as ArrowRight,
 } from "react-icons/lu";
 import WhatsAppIcon from "./WhatsAppIcon";
-import { categories, EMAIL, PHONE_PRIMARY, PHONE_SECONDARY, waLink } from "@/data/catalog";
+import { categories, EMAIL, PHONE_PRIMARY, waLink } from "@/data/catalog";
 
 const company = [
   { label: "About Us", href: "/about" },

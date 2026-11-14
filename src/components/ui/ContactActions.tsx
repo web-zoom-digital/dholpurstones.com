@@ -3,7 +3,7 @@ import { LuPhone as Phone, LuMessageSquareText as Enquiry } from "react-icons/lu
 import WhatsAppIcon from "../WhatsAppIcon";
 import Button from "./Button";
 import EnquiryButton from "./EnquiryButton";
-import { waLink, PHONE_SECONDARY } from "@/data/catalog";
+import { waLink, PHONE_PRIMARY } from "@/data/catalog";
 
 interface ContactActionsProps {
   /** Short label saved with the lead, e.g. "Sandstone modal". */
@@ -45,13 +45,13 @@ export default function ContactActions({
         WhatsApp
       </Button>
       <Button
-        href="tel:+919057355232"
+        href="tel:+919414945457"
         variant={tone === "dark" ? "outline-light" : "outline"}
         size={size}
         className="w-full sm:w-auto"
       >
         <Phone className="h-[18px] w-[18px]" />
-        Call {PHONE_SECONDARY}
+        Call {PHONE_PRIMARY}
       </Button>
     </div>
   );

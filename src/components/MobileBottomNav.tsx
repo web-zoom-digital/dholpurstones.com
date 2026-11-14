@@ -26,7 +26,7 @@ const tabs = [
       ["/products", "/sandstone", "/wall-cladding", "/farmhouse-gardens", "/articles", "/semi-precious", "/exclusive-imported"].some((r) => p.startsWith(r)),
   },
   null, // WhatsApp FAB slot
-  { label: "Call", href: "tel:+919057355232", icon: Phone, match: () => false },
+  { label: "Call", href: "tel:+919414945457", icon: Phone, match: () => false },
   { label: "Enquiry", href: "#enquiry", icon: Contact, match: (p: string) => p.startsWith("/contact") },
 ] as const;
 

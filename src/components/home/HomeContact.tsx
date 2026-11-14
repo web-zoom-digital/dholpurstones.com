@@ -9,7 +9,7 @@ import {
 import WhatsAppIcon from "../WhatsAppIcon";
 import EnquiryForm from "../EnquiryForm";
 import { Reveal } from "../ui/Reveal";
-import { waLink, EMAIL, PHONE_PRIMARY, PHONE_SECONDARY } from "@/data/catalog";
+import { waLink, EMAIL, PHONE_PRIMARY } from "@/data/catalog";
 
 export default function HomeContact() {
   return (
@@ -49,7 +49,7 @@ export default function HomeContact() {
             </li>
             <li>
               <a
-                href="tel:+919057355232"
+                href="tel:+919414945457"
                 className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4 transition-colors hover:border-gold/60"
               >
                 <span className="flex h-11 w-11 items-center justify-center rounded-full bg-gold text-forest">
@@ -57,7 +57,7 @@ export default function HomeContact() {
                 </span>
                 <span>
                   <span className="block text-xs font-semibold uppercase tracking-wider text-white/55">Call</span>
-                  <span className="block text-base font-bold text-white">{PHONE_SECONDARY}</span>
+                  <span className="block text-base font-bold text-white">{PHONE_PRIMARY}</span>
                 </span>
               </a>
             </li>
