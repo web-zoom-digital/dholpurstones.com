@@ -77,6 +77,16 @@ function CatalogCardImage({
           transition={{ duration: 0.4 }}
           className="absolute inset-0"
         >
+          {it.imageFit === "contain" && (
+            <Image
+              src={images[cardIdx]}
+              alt=""
+              fill
+              aria-hidden="true"
+              sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+              className="scale-110 object-cover opacity-40 blur-md"
+            />
+          )}
           <Image
             src={images[cardIdx]}
             alt={it.name}

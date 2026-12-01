@@ -464,6 +464,10 @@ export const articleSubs: SubCategory[] = [
 /** Every hand-carved article photo from stone-article-manmade, used by the gallery on /articles. */
 export const articleGallery: { src: string; alt: string }[] = [
   {
+    src: "/stone-articles/stone-article-front.jpeg",
+    alt: "Hand-carved polished black marble Nandi Ji statue with gold-accented ornamentation on a carved pink sandstone Om pedestal",
+  },
+  {
     src: "/stone-article-manmade/WhatsApp Image 2026-10-24 at 12.06.31 PM.jpeg",
     alt: "Hand-carved natural Dholpur sandstone temple mandir with jali screens and stepped shikhara",
   },

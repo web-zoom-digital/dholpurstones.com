@@ -31,6 +31,30 @@ import {
 /* ─── Stone article data ───────────────────────────────────────────────── */
 const articles = [
   {
+    id: "sacred-black-marble-nandi-statue",
+    name: "Royal Black Marble Nandi Ji Statue on Sandstone Om Pedestal",
+    subtitle: "Hand-Carved Polished Black Stone Nandi with Gold Ornamentation & Carved Sandstone Base",
+    image: "/stone-articles/stone-article-front.jpeg",
+    imageFit: "contain" as const,
+    category: "TEMPLE & SACRED SCULPTURE",
+    material: "Polished Black Marble & Dholpur Sandstone",
+    desc: "Monumental seated Nandi Ji sculpture masterfully hand-carved from dense, mirror-polished black stone with ornate gold-accented horns, ceremonial temple bells, jeweled necklaces, and an intricately embossed saddlecloth. Elevated upon a curved Dholpur pink sandstone pedestal featuring deep-relief floral scrollwork and a central sacred Om medallion.",
+    specs: [
+      { label: "Statue Material", value: "Mirror-Polished Natural Black Marble / Granite" },
+      { label: "Pedestal Material", value: "Hand-Carved Dholpur Pink Sandstone" },
+      { label: "Detailing", value: "Gilded Horns, Temple Bells, Ornate Saddlecloth & Anklets" },
+      { label: "Pedestal Relief", value: "Central Sacred Om (ॐ) Medallion with Floral Scrollwork" },
+      { label: "Placement", value: "Temple Courtyards, Shiva Sanctums & Estate Lawns" },
+    ],
+    highlights: [
+      "High-gloss black stone finish contrasts majestically with intricate golden ornamentation",
+      "Hand-carved Dholpur sandstone circular plinth with deep-relief floral friezes",
+      "Engineered for monumental outdoor temples, estate gardens, and sacred atriums",
+      "Customizable statue dimensions, finish options, and bespoke pedestal inscriptions",
+    ],
+    waMsg: "Hello Dholpurstones.com, I am inquiring about the Royal Black Marble Nandi Ji Statue on Sandstone Om Pedestal.",
+  },
+  {
     id: "sandstone-temple-mandir",
     name: "Hand-Carved Sandstone Temple Mandir",
     subtitle: "Jali-Walled Natural Sandstone Shrine with Shikhara Spire",
@@ -799,6 +823,7 @@ const items: CatalogItem[] = articles.map((a) => ({
   meta: a.material,
   subtitle: a.subtitle,
   image: a.image,
+  imageFit: "imageFit" in a ? a.imageFit : undefined,
   desc: a.desc,
   specs: a.specs,
   highlights: a.highlights,
