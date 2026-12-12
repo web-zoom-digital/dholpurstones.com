@@ -150,12 +150,8 @@ export default function SandstoneSection() {
         />
       </div>
 
-      {/* 3. Outer Edge Decorative Elements (Proportioned for Mobile + Desktop) */}
-      <motion.div
-        aria-hidden="true"
-        style={{ y: subtleParallaxY }}
-        className="pointer-events-none absolute inset-0 select-none"
-      >
+      {/* 3. Outer Edge Decorative Curves (Locked Flush to Section Corners) */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 select-none">
         {/* Top-Left Flowing Dark Emerald Curve with Champagne-Gold Rim */}
         <svg
           viewBox="0 0 420 260"
@@ -225,6 +221,14 @@ export default function SandstoneSection() {
             strokeWidth="1.4"
           />
         </svg>
+      </div>
+
+      {/* Subtle Floating Interior Decorative Elements (Gentle Parallax) */}
+      <motion.div
+        aria-hidden="true"
+        style={{ y: subtleParallaxY }}
+        className="pointer-events-none absolute inset-0 select-none"
+      >
 
         {/* Top-Right Faint Architectural Silhouette Shadow */}
         <svg
