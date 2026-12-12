@@ -21,6 +21,7 @@ interface LandscapeItem {
   images?: string[];
   imagePosition?: string;
   imageFit?: "cover" | "contain";
+  unoptimized?: boolean;
   provenance: string;
   desc: string;
   idealFor: string;
@@ -30,6 +31,32 @@ interface LandscapeItem {
 }
 
 const landscapeSolutions: LandscapeItem[] = [
+  {
+    id: "turnkey-courtyard-stonework",
+    category: "farmhouse",
+    title: "Palatial Courtyard, Lotus Fountain & Carved Stone Seating",
+    tag: "Turnkey Estate Ensemble",
+    subtitle: "Sculpted Sandstone Pavilions, Cascading Waterfalls & Floral Seating",
+    image: "/garden-stonework/luxury-farmhouse-courtyard-stonework.jpg",
+    imageFit: "contain",
+    unoptimized: true,
+    provenance: "Direct Dholpur Sandstone Quarries & Sikandra Master Ateliers",
+    desc: "Complete architectural stone courtyard orchestration for luxury farm houses and country estates — combining hand-carved sandstone gazebos, monumental ribbon sculptures, tiered lotus waterfall cascades, and deeply sculpted floral outdoor sofas, tables, and stone lanterns.",
+    idealFor: "Grand Estate Courtyards, Luxury Farm House Lawns, Resort Plazas, Heritage Mansion Gardens",
+    specs: [
+      { label: "Stone Selection", value: "Dholpur Pink & Beige Sandstone with Black Marble Accents" },
+      { label: "Key Elements", value: "Lotus Cascade Fountain, Carved Gazebo, Ribbon Monolith & Stone Sofa Set" },
+      { label: "Craftsmanship", value: "100% Hand-Chiseled Architectural Relief & Precision Assembly" },
+      { label: "Execution", value: "Design, Quarry Fabrication & On-Site Turnkey Installation" },
+    ],
+    features: [
+      "Monolithic sculpted ribbon centerpiece paired with multi-tier lotus waterfall cascades",
+      "Hand-carved sandstone chhatri gazebo with fluted columns and decorative cornice work",
+      "Bespoke floral-relief carved stone sofa seating, low table, and matching jali lanterns",
+      "Coordinated natural stone facade, steps, and paving from a single matched quarry vein",
+    ],
+    waMsg: "Hello Dholpurstones.com, I would like to inquire about Turnkey Luxury Farm House Courtyard Stonework, Lotus Fountains & Carved Stone Seating.",
+  },
   {
     id: "farmhouse-landscaping",
     category: "farmhouse",
@@ -132,14 +159,16 @@ const landscapeSolutions: LandscapeItem[] = [
     title: "Grand Tiered & Cascading Estate Water Fountains",
     tag: "Master Artisan Centerpieces",
     subtitle: "Tiered Cascading Marble & Sandstone Water Fountains",
-    image: "/garden-stonework/luxury-farmhouse-tiered-water-fountain.jpg",
+    image: "/garden-stonework/luxury-farmhouse-lotus-water-fountain.jpg",
     images: [
+      "/garden-stonework/luxury-farmhouse-lotus-water-fountain.jpg",
       "/garden-stonework/luxury-farmhouse-tiered-water-fountain.jpg",
       "/garden-stonework/WhatsApp Image 2026-10-23 at 6.01.43 PM.jpeg",
       "/garden-stonework/WhatsApp Image 2026-10-23 at 6.01.43 PM (1).jpeg",
       "/garden-stonework/WhatsApp Image 2026-10-24 at 12.06.33 PM (1).jpeg",
       "/garden-stonework/WhatsApp Image 2026-10-23 at 6.01.44 PM.jpeg",
     ],
+    unoptimized: true,
     provenance: "Sikandra Heritage Sculpting Ateliers & Dholpur Quarries",
     desc: "Monumental natural marble and sandstone centerpiece fountains featuring multi-tiered cascading water spillways, hand-sculpted fluted scalloped basins, rotating polished stone spheres, and precision-carved royal elephant water spouts. Pre-plumbed with concealed internal conduits, creating an acoustic water focal point for prestigious luxury farm house estates.",
     idealFor: "Palatial Courtyards, Estate Driveway Rotundas, Luxury Farm House Lawns, Luxury Hotel Entrances",
@@ -290,6 +319,7 @@ const items: CatalogItem[] = landscapeSolutions.map((l) => ({
   images: l.images && l.images.length > 0 ? l.images : [l.image],
   imagePosition: l.imagePosition,
   imageFit: l.imageFit,
+  unoptimized: l.unoptimized,
   desc: `${l.desc} Ideal for: ${l.idealFor}.`,
   specs: l.specs,
   highlights: l.features,

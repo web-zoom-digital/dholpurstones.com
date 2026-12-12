@@ -29,6 +29,7 @@ export interface CatalogItem {
   images?: string[];
   imagePosition?: string;
   imageFit?: "cover" | "contain";
+  unoptimized?: boolean;
   desc: string;
   specs: { label: string; value: string }[];
   highlights: string[];
@@ -91,6 +92,7 @@ function CatalogCardImage({
             src={images[cardIdx]}
             alt={it.name}
             fill
+            unoptimized={it.unoptimized}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className={`transition-transform duration-700 ease-out group-hover:scale-[1.06] ${
               it.imageFit === "contain"
@@ -320,6 +322,7 @@ export default function CatalogGrid({
                       src={activeImages[activeImgIdx] || active.image}
                       alt={`${active.name} - image ${activeImgIdx + 1}`}
                       fill
+                      unoptimized={active.unoptimized}
                       sizes="(max-width: 1024px) 100vw, 1200px"
                       className="object-contain p-2 sm:p-4"
                       priority

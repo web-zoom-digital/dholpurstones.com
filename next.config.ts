@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
   /* Image optimization for Core Web Vitals */
   images: {
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 90],
     minimumCacheTTL: 2592000, // 30 days
   },
 
