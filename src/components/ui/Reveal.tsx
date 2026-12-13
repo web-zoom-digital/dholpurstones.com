@@ -19,8 +19,8 @@ export function Reveal({ children, delay = 0, y = 28, x = 0, className, ...rest 
       className={className}
       initial={{ opacity: 0, y, x }}
       whileInView={{ opacity: 1, y: 0, x: 0 }}
-      viewport={{ once: true, margin: "0px 0px -60px 0px" }}
-      transition={{ duration: 0.7, delay, ease }}
+      viewport={{ once: true, amount: "some" }}
+      transition={{ duration: 0.45, delay, ease }}
       {...rest}
     >
       {children}
@@ -30,12 +30,12 @@ export function Reveal({ children, delay = 0, y = 28, x = 0, className, ...rest 
 
 const container = {
   hidden: {},
-  show: { transition: { staggerChildren: 0.08 } },
+  show: { transition: { staggerChildren: 0.04 } },
 };
 
 const item = {
-  hidden: { opacity: 0, y: 28 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.65, ease } },
+  hidden: { opacity: 0, y: 20 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.45, ease } },
 };
 
 /** Parent that staggers any <StaggerItem> children as it scrolls into view. */
@@ -52,7 +52,7 @@ export function Stagger({
       variants={container}
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, margin: "0px 0px -60px 0px" }}
+      viewport={{ once: true, amount: "some" }}
     >
       {children}
     </motion.div>

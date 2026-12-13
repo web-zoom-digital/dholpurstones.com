@@ -9,21 +9,33 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
 ];
 
+const imageCacheHeaders = [
+  { key: "Cache-Control", value: "public, max-age=2592000, stale-while-revalidate=604800" },
+];
+
 const nextConfig: NextConfig = {
-  /* Image optimization for Core Web Vitals */
+  /* Serve pre-optimized static assets directly from CDN (avoids Vercel /_next/image quota 402s) */
   images: {
-    formats: ["image/avif", "image/webp"],
-    qualities: [75, 90],
-    minimumCacheTTL: 2592000, // 30 days
+    unoptimized: true,
   },
 
-  /* Security Headers */
+  /* Security & Static Image Caching Headers */
   async headers() {
     return [
       {
         source: "/(.*)",
         headers: securityHeaders,
       },
+      { source: "/assets/:path*", headers: imageCacheHeaders },
+      { source: "/sandstone/:path*", headers: imageCacheHeaders },
+      { source: "/semi-precious/:path*", headers: imageCacheHeaders },
+      { source: "/semi-precious-gallery/:path*", headers: imageCacheHeaders },
+      { source: "/garden-stonework/:path*", headers: imageCacheHeaders },
+      { source: "/wall-cladding/:path*", headers: imageCacheHeaders },
+      { source: "/stone-articles/:path*", headers: imageCacheHeaders },
+      { source: "/stone-article-manmade/:path*", headers: imageCacheHeaders },
+      { source: "/white-series-dolphur-color/:path*", headers: imageCacheHeaders },
+      { source: "/grey-marble/:path*", headers: imageCacheHeaders },
     ];
   },
 

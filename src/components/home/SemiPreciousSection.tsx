@@ -20,7 +20,7 @@ const GRID_VARIANTS = {
   hidden: {},
   show: {
     transition: {
-      staggerChildren: 0.08,
+      staggerChildren: 0.04,
     },
   },
 };
@@ -30,15 +30,15 @@ const makeCardVariants = (fromLeft: boolean, reduced: boolean | null) => ({
     ? { opacity: 0 }
     : {
         opacity: 0,
-        x: fromLeft ? -24 : 24,
-        y: 16,
+        x: fromLeft ? -18 : 18,
+        y: 12,
       },
   show: {
     opacity: 1,
     x: 0,
     y: 0,
     transition: {
-      duration: 0.68,
+      duration: 0.48,
       ease: LUXURY_EASE,
     },
   },
@@ -286,7 +286,7 @@ export default function SemiPreciousSection() {
           variants={GRID_VARIANTS}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.08 }}
+          viewport={{ once: true, amount: "some" }}
         >
           {semiPreciousSubs.map((s, idx) => {
             const fromLeft = idx % 2 === 0;

@@ -21,7 +21,7 @@ const GRID_VARIANTS = {
   hidden: {},
   show: {
     transition: {
-      staggerChildren: 0.08,
+      staggerChildren: 0.04,
     },
   },
 };
@@ -31,15 +31,15 @@ const makeCardVariants = (fromLeft: boolean, reduced: boolean | null) => ({
     ? { opacity: 0 }
     : {
         opacity: 0,
-        x: fromLeft ? -28 : 28,
-        y: 16,
+        x: fromLeft ? -20 : 20,
+        y: 12,
       },
   show: {
     opacity: 1,
     x: 0,
     y: 0,
     transition: {
-      duration: 0.7,
+      duration: 0.48,
       ease: LUXURY_EASE,
     },
   },
@@ -275,8 +275,8 @@ export default function Collections() {
           className="mx-auto mb-9 max-w-2xl px-4 text-center sm:mb-12 sm:px-0 lg:mb-14"
           initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.7, ease: LUXURY_EASE }}
+          viewport={{ once: true, amount: "some" }}
+          transition={{ duration: 0.5, ease: LUXURY_EASE }}
         >
           {/* Gold Lotus Emblem */}
           <div aria-hidden="true" className="mb-2.5 flex justify-center text-[#C5A15A]">
@@ -354,7 +354,7 @@ export default function Collections() {
           variants={GRID_VARIANTS}
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.08 }}
+          viewport={{ once: true, amount: "some" }}
         >
           {categories.map((cat, idx) => {
             const meta = CARD_META[cat.id];
@@ -382,8 +382,7 @@ export default function Collections() {
                       src={cat.image}
                       alt={`${cat.name} — ${cat.blurb}`}
                       fill
-                      loading="lazy"
-                      quality={90}
+                      loading="eager"
                       sizes="(max-width: 767px) 50vw, (max-width: 1023px) 50vw, 33vw"
                       className={`scale-100 object-cover ${meta.objectPosition} transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] motion-safe:group-hover:scale-[1.06]`}
                     />
