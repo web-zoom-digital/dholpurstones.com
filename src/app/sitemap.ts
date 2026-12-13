@@ -3,12 +3,17 @@ import { SITE_URL } from "@/lib/site";
 import { ALL_BLOG_POSTS } from "@/data/blogData";
 
 // Bump when page content changes so crawlers re-visit.
-const SITE_UPDATED = new Date("2026-10-23T00:00:00.000Z");
+const SITE_UPDATED = new Date("2026-12-13T00:00:00.000Z");
 
 const pages: { path: string; priority: number; freq: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
   { path: "", priority: 1.0, freq: "weekly" },
   { path: "/products", priority: 0.95, freq: "weekly" },
   { path: "/sandstone", priority: 0.95, freq: "weekly" },
+  { path: "/dholpur-stone-dealers", priority: 0.95, freq: "weekly" },
+  { path: "/dholpur-stone-dealers-in-delhi", priority: 0.95, freq: "weekly" },
+  { path: "/dholpur-stone-supplier", priority: 0.95, freq: "weekly" },
+  { path: "/dholpur-stone-manufacturers", priority: 0.95, freq: "weekly" },
+  { path: "/dholpur-red-sandstone", priority: 0.95, freq: "weekly" },
   { path: "/wall-cladding", priority: 0.95, freq: "weekly" },
   { path: "/farmhouse-gardens", priority: 0.95, freq: "weekly" },
   { path: "/articles", priority: 0.9, freq: "weekly" },

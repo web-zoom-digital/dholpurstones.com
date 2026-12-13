@@ -27,5 +27,14 @@ export async function POST(req: Request) {
     }),
   });
 
-  return NextResponse.json({ submitted: urlList.length, status: res.status });
+  const text = await res.text();
+  return NextResponse.json(
+    {
+      ok: res.ok,
+      submitted: urlList.length,
+      status: res.status,
+      ...(text ? { response: text } : {}),
+    },
+    { status: res.ok ? 200 : 502 }
+  );
 }

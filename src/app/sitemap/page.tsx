@@ -22,6 +22,16 @@ const groups = [
     links: [{ label: "All Products", href: "/products" }, ...categories.map((c) => ({ label: c.name, href: c.href }))],
   },
   {
+    title: "Dealers & Regional Hubs",
+    links: [
+      { label: "Dholpur Stone Dealers", href: "/dholpur-stone-dealers" },
+      { label: "Dealers & Supply in Delhi NCR", href: "/dholpur-stone-dealers-in-delhi" },
+      { label: "Wholesale Stone Supplier", href: "/dholpur-stone-supplier" },
+      { label: "Stone Manufacturers India", href: "/dholpur-stone-manufacturers" },
+      { label: "Dholpur Red Sandstone", href: "/dholpur-red-sandstone" },
+    ],
+  },
+  {
     title: "Company",
     links: [
       { label: "About Us", href: "/about" },

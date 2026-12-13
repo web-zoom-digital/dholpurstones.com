@@ -1,15 +1,19 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { LuPhone as Phone, LuMessageSquareText as Enquiry } from "react-icons/lu";
 import WhatsAppIcon from "./WhatsAppIcon";
 import { waLink } from "@/data/catalog";
+import { getIntentForPath } from "@/lib/pageIntent";
 import { openEnquiry } from "@/lib/leads";
 
 /** Desktop contact dock: WhatsApp, Call and Enquiry — always one click away. (Phones use the bottom bar.) */
 export default function FloatingWhatsApp() {
+  const pathname = usePathname();
   const [visible, setVisible] = useState(false);
+  const pageIntent = getIntentForPath(pathname);
 
   useEffect(() => {
     const t = setTimeout(() => setVisible(true), 900);
@@ -20,7 +24,7 @@ export default function FloatingWhatsApp() {
     {
       key: "enquiry",
       label: "Send Enquiry",
-      onClick: () => openEnquiry({ cta: "Floating dock" }),
+      onClick: () => openEnquiry({ cta: `Floating dock (${pageIntent.label})` }),
       icon: <Enquiry className="h-6 w-6" />,
       cls: "bg-gold text-forest",
     },
@@ -34,7 +38,7 @@ export default function FloatingWhatsApp() {
     {
       key: "wa",
       label: "WhatsApp",
-      href: waLink("Hello Dholpurstones.com, I would like to enquire about natural stone."),
+      href: waLink(pageIntent.whatsappMessage),
       icon: <WhatsAppIcon className="h-7 w-7 fill-white" size={28} />,
       cls: "bg-[#25D366] text-white",
     },

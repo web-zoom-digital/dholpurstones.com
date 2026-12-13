@@ -87,7 +87,7 @@ export default function GalleryClient() {
       category: "photo",
       title: "Dholpur Chocolate Sandstone",
       tag: "Sandstone Collection",
-      image: "/assets/products/dholpur_chocolate_teakwood.jpg",
+      image: "/assets/products/dholpur_chocolate_teakwood.jpeg",
       desc: "Rich chocolate-brown Dholpur sandstone with natural teak-wood graining, ideal for feature walls, cladding, pool surrounds and garden accents.",
     },
 

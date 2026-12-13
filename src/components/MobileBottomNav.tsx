@@ -13,7 +13,8 @@ import {
   LuChevronRight as ChevronRight,
 } from "react-icons/lu";
 import WhatsAppIcon from "./WhatsAppIcon";
-import { waLink, WHATSAPP_NUMBER, PHONE_PRIMARY } from "@/data/catalog";
+import { waLink, PHONE_PRIMARY } from "@/data/catalog";
+import { getIntentForPath } from "@/lib/pageIntent";
 import { openEnquiry } from "@/lib/leads";
 
 const tabs = [
@@ -23,7 +24,17 @@ const tabs = [
     href: "/products",
     icon: Grid,
     match: (p: string) =>
-      ["/products", "/sandstone", "/wall-cladding", "/farmhouse-gardens", "/articles", "/semi-precious", "/exclusive-imported"].some((r) => p.startsWith(r)),
+      [
+        "/products",
+        "/sandstone",
+        "/wall-cladding",
+        "/farmhouse-gardens",
+        "/articles",
+        "/semi-precious",
+        "/exclusive-imported",
+        "/dholpur-stone-",
+        "/dholpur-red-sandstone",
+      ].some((r) => p.startsWith(r)),
   },
   null, // WhatsApp FAB slot
   { label: "Call", href: "tel:+919414945457", icon: Phone, match: () => false },
@@ -40,6 +51,7 @@ const quickMessages = [
 export default function MobileBottomNav() {
   const pathname = usePathname();
   const [sheetOpen, setSheetOpen] = useState(false);
+  const pageIntent = getIntentForPath(pathname);
 
   return (
     <div className="sm:hidden">
@@ -106,7 +118,7 @@ export default function MobileBottomNav() {
                 </button>
                 <div className="grid grid-cols-2 gap-2 pt-1">
                   <a
-                    href={`https://wa.me/${WHATSAPP_NUMBER}`}
+                    href={waLink(pageIntent.whatsappMessage)}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setSheetOpen(false)}
@@ -136,7 +148,7 @@ export default function MobileBottomNav() {
         style={{ bottom: "calc(0.75rem + env(safe-area-inset-bottom))" }}
       >
         <div className="grid grid-cols-5 items-end px-1.5 pb-1.5 pt-1.5">
-          {tabs.map((tab, i) => {
+          {tabs.map((tab) => {
             if (!tab) {
               return (
                 <div key="fab" className="relative flex justify-center">

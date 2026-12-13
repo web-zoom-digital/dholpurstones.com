@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
@@ -244,7 +245,7 @@ const items: CatalogItem[] = sandstoneList.map((s) => ({
   meta: s.provenance,
   subtitle: s.color,
   image: s.image,
-  images: (s as any).images || [s.image],
+  images: ("images" in s && Array.isArray(s.images) ? s.images : [s.image]),
   desc: s.longDesc,
   specs: s.specs,
   highlights: s.highlights,
@@ -289,6 +290,29 @@ export default function SandstonePage() {
             subtitle="Tap any colour or finish for specifications — then explore high-resolution photos in the full-screen slider, or message us on WhatsApp for samples and factory pricing."
           />
           <CatalogGrid items={items} ctaPrefix="Sandstone" cols="sm:grid-cols-2 lg:grid-cols-3" />
+
+          <div className="mt-10 rounded-[1.5rem] border border-gold/30 bg-white p-5 sm:p-6">
+            <p className="font-heading text-xs font-bold uppercase tracking-[0.14em] text-gold-deep">
+              Direct Dealer, Supplier &amp; Regional Hubs
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2.5">
+              <Link href="/dholpur-red-sandstone" className="rounded-full border border-forest/20 bg-ivory px-4 py-2 text-xs font-bold text-ink transition-colors hover:border-gold hover:bg-forest hover:text-gold">
+                Dholpur Red Sandstone (Agra Red) Direct
+              </Link>
+              <Link href="/dholpur-stone-dealers" className="rounded-full border border-forest/20 bg-ivory px-4 py-2 text-xs font-bold text-ink transition-colors hover:border-gold hover:bg-forest hover:text-gold">
+                Dholpur Stone Dealers Desk
+              </Link>
+              <Link href="/dholpur-stone-dealers-in-delhi" className="rounded-full border border-forest/20 bg-ivory px-4 py-2 text-xs font-bold text-ink transition-colors hover:border-gold hover:text-gold">
+                Dholpur Stone Dealers in Delhi NCR
+              </Link>
+              <Link href="/dholpur-stone-supplier" className="rounded-full border border-forest/20 bg-ivory px-4 py-2 text-xs font-bold text-ink transition-colors hover:border-gold hover:bg-forest hover:text-gold">
+                Wholesale Stone Supplier
+              </Link>
+              <Link href="/dholpur-stone-manufacturers" className="rounded-full border border-forest/20 bg-ivory px-4 py-2 text-xs font-bold text-ink transition-colors hover:border-gold hover:bg-forest hover:text-gold">
+                Dholpur Stone Manufacturers India
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
 

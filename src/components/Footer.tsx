@@ -21,6 +21,11 @@ const company = [
 ];
 
 const support = [
+  { label: "Dholpur Stone Dealers", href: "/dholpur-stone-dealers" },
+  { label: "Dealers in Delhi NCR", href: "/dholpur-stone-dealers-in-delhi" },
+  { label: "Wholesale Supplier", href: "/dholpur-stone-supplier" },
+  { label: "Manufacturers India", href: "/dholpur-stone-manufacturers" },
+  { label: "Dholpur Red Sandstone", href: "/dholpur-red-sandstone" },
   { label: "Quality Process", href: "/resources#quality" },
   { label: "Packaging & Machinery", href: "/resources#packaging" },
   { label: "Exhibitions", href: "/resources#exhibition" },
@@ -86,9 +91,15 @@ export default function Footer() {
                 </span>
               </li>
               <li className="flex gap-3">
+                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                <a href="tel:+919414945457" className="text-white/75 transition-colors hover:text-gold">
+                  {PHONE_PRIMARY} (Call Direct)
+                </a>
+              </li>
+              <li className="flex gap-3">
                 <WhatsAppIcon className="mt-0.5 h-4 w-4 shrink-0 fill-[#25D366]" size={16} />
                 <a
-                  href={waLink("Hello Dholpurstones.com, I would like to inquire about natural stone.")}
+                  href={waLink("Hello Dholpurstones.com, I visited your website footer and would like to enquire about natural stone.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/75 transition-colors hover:text-gold"

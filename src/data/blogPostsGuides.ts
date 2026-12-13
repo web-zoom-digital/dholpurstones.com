@@ -838,4 +838,283 @@ export const LEAD_GUIDE_POSTS: BlogPost[] = [
         "For warmth, grip and flexibility outdoors, Dholpur sandstone is hard to beat. Request a free quote to compare finishes and pricing for your area.",
     },
   }),
+
+  guide({
+    slug: "dholpur-stone-dealers-in-delhi-ncr-direct-quarry-buying-guide",
+    title: "Dholpur Stone Dealers & Suppliers in Delhi NCR: Direct Quarry Dispatch vs Local Yards",
+    excerpt:
+      "Compare buying from local Delhi stone yards versus ordering directly from mine owners in Dholpur (240 km via NH-44). Transit times for Chattarpur, Gurugram, Noida, plus dealer contact numbers.",
+    category: "Buying Guides",
+    readTime: "6 min read",
+    publishedDate: "December 13, 2026",
+    featuredImage: "/assets/blog/front-elevation-architecture.jpg",
+    imageAlt: "Luxury Delhi NCR front elevation clad in calibrated Dholpur sandstone",
+    tags: [
+      "Dholpur stone dealers in delhi",
+      "Dholpur stone supplier in delhi",
+      "Dholpur stone manufacturers in delhi",
+      "Dholpur stone dealers near me",
+      "Dholpur stone dealers contact number",
+      "Chattarpur farmhouse sandstone",
+    ],
+    keyTakeaways: [
+      "Dholpur is only 240 km from South Delhi on NH-44 — dedicated trucks reach Chattarpur, Gurugram, Noida and Faridabad in 4 to 5 hours.",
+      "Buying directly from quarry owners removes city yard rent and middleman markups while guaranteeing single-lot colour uniformity.",
+      "Our direct Delhi NCR dealer & dispatch contact desk is +91 94149 45457 (Phone & WhatsApp).",
+      "Both single-villa part loads (from 800 sq ft upward) and full 10/12-tyre truckloads can dispatch directly to site.",
+    ],
+    faqs: [
+      {
+        question: "What is the Dholpur stone dealers contact number for Delhi NCR?",
+        answer:
+          "Call or WhatsApp +91 94149 45457 directly to reach B P Garg & Sons (Dholpurstones.com), mine owners and suppliers shipping daily into South Delhi, Chattarpur, Gurugram, Noida, and Faridabad.",
+      },
+      {
+        question: "How long does truck delivery take from Dholpur to Delhi?",
+        answer:
+          "Because Dholpur sits directly on NH-44 (Agra–Dholpur–Delhi corridor), dispatches normally reach Delhi NCR sites within 4 to 6 hours of factory gate-pass clearance.",
+      },
+      {
+        question: "Can homeowners and architects inspect samples before ordering in Delhi?",
+        answer:
+          "Yes. Send your required colour, thickness, and finish on WhatsApp (+91 94149 45457) for overnight sample delivery plus live lot videos from our factory floor.",
+      },
+    ],
+    content: {
+      intro:
+        "Homeowners, architects and farmhouse builders searching for Dholpur stone dealers in Delhi or Dholpur stone supplier in Delhi often visit local marble markets first — unaware that the quarry source itself is barely a four-hour highway drive south of South Delhi.",
+      sections: [
+        {
+          id: "delhi-direct-advantage",
+          heading: "Why Delhi NCR Buyers Prefer Quarry-Direct Dispatch",
+          paragraphs: [
+            "Every layer between the mine and your villa adds freight unloading, stockyard storage rent, and commission. Even more importantly, city retail yards buy leftover small lots from multiple quarries, which creates visible shade patches across large front elevations.",
+            "Ordering direct from B P Garg & Sons (Dholpurstones.com) puts your project directly onto our Dholpur factory cutting schedule — matching single-bench shade lots in exact calibrated thicknesses.",
+          ],
+          table: {
+            caption: "Delhi NCR Delivery Comparison: Direct Quarry Dispatch vs City Stockist",
+            headers: ["Buying Factor", "Direct From Dholpurstones.com", "Delhi Local Retail Stockist"],
+            rows: [
+              ["Transit Time to South Delhi", "4–5 hours direct via NH-44", "Same day for small in-stock items"],
+              ["Pricing Layers", "Factory gate price + single direct freight", "Quarry -> Broker -> Yard rent -> Buyer"],
+              ["Thickness Calibration", "Exact 18mm–50mm, plus CNC fluted & jalis", "Mostly fixed 20–25mm stock only"],
+              ["Shade Uniformity", "Sorted from single quarry bench lot", "Mixed quarry origins"],
+            ],
+          },
+        },
+        {
+          id: "areas-covered",
+          heading: "Delhi NCR Zones Served Daily",
+          paragraphs: ["Our fleet dispatches daily across Delhi NCR and surrounding highway corridors:"],
+          bullets: [
+            "South Delhi Farmhouse Belts: Chattarpur, Sainik Farms, Westend Greens, DLF Chattarpur, Vasant Kunj",
+            "Gurugram & Sohna Road: DLF Phases, Golf Course Extension, Manesar estates & resorts",
+            "Noida & Greater Noida: Luxury villas, institutional campuses and Yamuna Expressway plots",
+            "Central Delhi, Faridabad & Ghaziabad: Agra Red, Beige and carved temple restorations",
+          ],
+        },
+      ],
+      conclusion:
+        "Whether you need 1,000 sq ft of calibrated front elevation panels or complete farmhouse garden stonework in Delhi NCR, call +91 94149 45457 or visit our dedicated /dholpur-stone-dealers-in-delhi desk for same-day factory pricing.",
+    },
+  }),
+
+  guide({
+    slug: "dholpur-stone-manufacturers-in-india-how-to-verify-mine-owner",
+    title: "Dholpur Stone Manufacturers in India: Checklist to Verify a Mine Owner vs Broker",
+    excerpt:
+      "Searching a Dholpur stone manufacturers list? Learn the 6-point verification checklist to distinguish actual Dholpur quarry owners and CNC manufacturers from commission brokers.",
+    category: "Export & Business",
+    readTime: "6 min read",
+    publishedDate: "December 13, 2026",
+    featuredImage: "/assets/quarry_mining_operations.jpg",
+    imageAlt: "Monolithic quarry bench mining and factory gangsaw operations in Dholpur",
+    tags: [
+      "Dholpur stone manufacturers",
+      "Dholpur stone manufacturers in india",
+      "Dholpur stone manufacturers list",
+      "Dholpur stone manufacturers contact number",
+      "Dholpur sandstone quarry owner",
+    ],
+    keyTakeaways: [
+      "Many directories mix genuine quarry-owning manufacturers with one-room commission agents.",
+      "Always verify physical Dholpur industrial registration (PIN 328026), gangsaw/CNC machinery, and batch video proof.",
+      "B P Garg & Sons / Garg Corporation Ltd. (Dholpurstones.com) has operated own quarries and processing plants since 1953.",
+      "Direct manufacturer contact number for quotes, test reports, and export crating: +91 94149 45457.",
+    ],
+    faqs: [
+      {
+        question: "Who is on the verified Dholpur stone manufacturers list in India?",
+        answer:
+          "Established since 1953, B P Garg & Sons / Garg Corporation Ltd. (Dholpurstones.com) is an active mine-owning Dholpur stone manufacturer operating quarry benches and automated cutting lines in Dholpur, Sikandra, and Kishangarh, with supply credentials including Parliament House, Akshardham, and 50+ ISKCON temples.",
+      },
+      {
+        question: "What is the contact number of genuine Dholpur stone manufacturers?",
+        answer:
+          "Reach our factory & quarry dispatch desk directly on +91 94149 45457 (Phone & WhatsApp) or gargcorporationltd@gmail.com.",
+      },
+      {
+        question: "Why does buying from a quarry-owning manufacturer reduce stone wastage?",
+        answer:
+          "In-house multi-cutters and CNC bridges saw slabs cleanly to your drawing schedule (±1mm calibration), eliminating uneven thickness wedges and excessive site trimming.",
+      },
+    ],
+    content: {
+      intro:
+        "When architects or project procurement heads browse a Dholpur stone manufacturers list online, distinguishing between genuine mine-owning processors and trading brokers protects both project budget and stone longevity.",
+      sections: [
+        {
+          id: "verification-checklist",
+          heading: "6 Checks Before Ordering From Any Dholpur Stone Manufacturer",
+          paragraphs: ["Use this practical due-diligence checklist before issuing a purchase order:"],
+          bullets: [
+            "Quarry Lease & Extraction Proof: Ask for live bench extraction photos and batch block numbering.",
+            "Machinery Under One Roof: Confirm wire-sawing, gangsawing, edge-cutting, and 8-axis CNC profiling.",
+            "Verified Local Origin Address: Check presence at Dholpur industrial stone belt (328026) and Sikandra carving hub.",
+            "IS 3622 / IS 1121 / IS 1124 Test Data: Authentic manufacturers provide compressive strength & absorption specs.",
+            "Multi-Year Landmark Credentials: Request references across government, temple, and hospitality landmarks.",
+            "ISPM-15 Export Packaging: Verify internal timber crating and foam interleaving for breakage-free delivery.",
+          ],
+        },
+        {
+          id: "our-network",
+          heading: "The Dholpurstones.com Group Standard (Est. 1953)",
+          paragraphs: [
+            "Led by Managing Director Mr. Arvind Garg and awarded by the Government of India for 300+ sandstone front elevation designs, our group controls every step from raw stone extraction in Dholpur to carved architectural sculptures in Sikandra and marble slabs in Kishangarh.",
+          ],
+        },
+      ],
+      conclusion:
+        "Ready to review factory credentials or request custom CNC slab pricing? Explore our /dholpur-stone-manufacturers hub or call +91 94149 45457 directly.",
+    },
+  }),
+
+  guide({
+    slug: "dholpur-red-sandstone-dealer-supplier-manufacturer-guide",
+    title: "Dholpur Red Sandstone: Direct Dealer, Supplier & Manufacturer Specs, Sizes & Uses",
+    excerpt:
+      "Complete guide to buying Dholpur Red Sandstone (Agra Red) direct from quarry manufacturers — compressive strength (98.5 MPa), standard slab thicknesses, finishes, and direct ordering.",
+    category: "Buying Guides",
+    readTime: "6 min read",
+    publishedDate: "December 13, 2026",
+    featuredImage: "/sandstone/agra-red-sandstone.jpeg",
+    imageAlt: "Freshly sawn stacks of Dholpur Red / Agra Red Sandstone blocks and tiles",
+    tags: [
+      "Dholpur red sandstone",
+      "Dholpur red sandstone dealer",
+      "Dholpur red sandstone supplier",
+      "Dholpur red sandstone manufacturer",
+      "Agra red sandstone",
+    ],
+    keyTakeaways: [
+      "Dholpur Red Sandstone and Agra Red Sandstone come from the same ferruginous quartzitic seam in eastern Rajasthan.",
+      "High compressive strength (~98.5 MPa dry) and <1.15% water absorption make it ideal for heritage facades, driveways, and boundary walls.",
+      "Never buy thin uncalibrated slabs for outdoor driveways — use 35–50mm shotblasted red pavers.",
+      "Order direct from our Dholpur Red Sandstone manufacturing unit on +91 94149 45457.",
+    ],
+    faqs: [
+      {
+        question: "Who is a direct Dholpur Red Sandstone dealer & manufacturer?",
+        answer:
+          "Dholpurstones.com (B P Garg & Sons, Estd. 1953) quarries, manufactures, and supplies Dholpur Red (Agra Red) sandstone in blocks, calibrated tiles, CNC panels, and cobbles across India and abroad. Contact: +91 94149 45457.",
+      },
+      {
+        question: "What finishes are best for Dholpur Red Sandstone?",
+        answer:
+          "Use Fine Honed or Gangsaw Sawn for clean contemporary walls, Rockface for rustic perimeter plinths, and Shotblasted (anti-slip R11) for rain-exposed steps and car driveways.",
+      },
+      {
+        question: "How does Dholpur Red Sandstone handle extreme Indian summers and monsoons?",
+        answer:
+          "With dense quartzitic silica bonding and natural iron-oxide colouration, it experiences zero UV fade, zero peeling, and negligible thermal spalling across decades outdoors.",
+      },
+    ],
+    content: {
+      intro:
+        "Searched widely as both Dholpur Red Sandstone and Agra Red Sandstone, this deep terracotta quartzitic stone built India's most enduring forts, Parliament buildings, and palaces. Here is how to specify and source genuine lots directly from the manufacturer.",
+      sections: [
+        {
+          id: "specs-red",
+          heading: "Technical Specifications of Dholpur Red Sandstone",
+          paragraphs: ["Published factory benchmarks for quarry-selected Agra-Dholpur crimson beds:"],
+          table: {
+            caption: "Engineering & Sizing Specifications — Dholpur Red / Agra Red Sandstone",
+            headers: ["Parameter", "Specification"],
+            rows: [
+              ["Compressive Strength", "98.5 MPa Dry / 89.2 MPa Wet"],
+              ["Water Absorption & Density", "< 1.15% by weight • 2.62 g/cm³"],
+              ["Wall Cladding Thickness", "18mm, 20mm, 25mm calibrated + CNC fluted"],
+              ["Driveway & Paver Thickness", "35mm, 40mm, 50mm shotblasted or tumbled"],
+              ["Custom Carving Availability", "Mandirs, columns, chhatris, jalis & brackets"],
+            ],
+          },
+        },
+        {
+          id: "ordering-red",
+          heading: "How to Order Direct Without Broker Blending",
+          paragraphs: [
+            "Because red sandstone colour deepens across different quarry seams, always ask your Dholpur Red Sandstone dealer/manufacturer to commit a single numbered lot to your full facade requirement before cutting begins.",
+          ],
+        },
+      ],
+      conclusion:
+        "See live lot videos and slab pricing on our /dholpur-red-sandstone page, or WhatsApp +91 94149 45457 with your square footage.",
+    },
+  }),
+
+  guide({
+    slug: "dholpur-stone-supplier-price-per-sq-ft-wholesale-contact-guide",
+    title: "Dholpur Stone Supplier Wholesale Guide: Pricing Factors, Sizes & Direct Contact Number",
+    excerpt:
+      "Understand what decides Dholpur stone wholesale supplier rates per sq ft — thickness, calibration, finish, colour, and truckload freight — plus our direct sales phone number.",
+    category: "Buying Guides",
+    readTime: "5 min read",
+    publishedDate: "December 13, 2026",
+    featuredImage: "/assets/blog/marble-sandstone-royal-palace.jpg",
+    imageAlt: "Wholesale calibrated Dholpur sandstone slabs and tiles ready for dispatch",
+    tags: [
+      "Dholpur stone supplier",
+      "Dholpur stone supplier contact number",
+      "Dholpur stone supplier phone number",
+      "Dholpur stone supplier near me",
+      "Dholpur sandstone price",
+    ],
+    keyTakeaways: [
+      "Be wary of flat teaser quotes without thickness or finish — a 20mm rockface tile and a 40mm CNC fluted slab have completely different factory costs.",
+      "Combining slabs, elevation cladding, and garden pavers onto a single direct truck dramatically lowers per-sq-ft freight cost.",
+      "Direct wholesale Dholpur stone supplier phone & WhatsApp desk: +91 94149 45457.",
+    ],
+    faqs: [
+      {
+        question: "What is Dholpurstones.com wholesale supplier phone number?",
+        answer:
+          "You can call or message +91 94149 45457 (Monday–Saturday, 9 AM–7 PM IST) or email gargcorporationltd@gmail.com for factory-gate wholesale rates.",
+      },
+      {
+        question: "What five details should I send for an accurate quote?",
+        answer:
+          "Share: (1) Stone colour, (2) Tile/slab dimensions, (3) Thickness in mm, (4) Surface finish, and (5) Delivery city PIN code + approximate quantity in sq ft.",
+      },
+    ],
+    content: {
+      intro:
+        "Buyers contacting a Dholpur stone supplier for the first time often notice wide price differences between quotes. Understanding the exact variables behind per-sq-ft rates lets you compare offers apples-to-apples.",
+      sections: [
+        {
+          id: "price-drivers",
+          heading: "5 Real Factors That Control Dholpur Stone Supplier Rates",
+          paragraphs: ["Every honest quarry quote breaks pricing down across five parameters:"],
+          bullets: [
+            "Stone Colour & Grade Selection: First-grade spotless Beige/Pink vs commercial natural variation.",
+            "Slab Dimensions: Large gangsaw formats (600x900mm+) yield fewer slabs per block than 300x300mm tiles.",
+            "Thickness Calibration: 18mm–20mm cladding vs 40mm–50mm structural driveway paving.",
+            "Secondary Processing: Raw sawn vs honed, shotblasted, tumbled, bullnosed, or CNC fluted.",
+            "Load Optimization: Full 18–25 tonne highway truck dispatch halves logistics cost per sq ft vs tiny parcels.",
+          ],
+        },
+      ],
+      conclusion:
+        "Get a transparent itemized estimate in 24 hours — call +91 94149 45457 or visit /dholpur-stone-supplier to send your project BOQ.",
+    },
+  }),
 ];

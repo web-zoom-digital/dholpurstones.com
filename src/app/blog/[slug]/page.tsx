@@ -13,9 +13,9 @@ import Button from "@/components/ui/Button";
 import EnquiryButton from "@/components/ui/EnquiryButton";
 import { Reveal } from "@/components/ui/Reveal";
 import { ALL_BLOG_POSTS, getBlogPostBySlug } from "@/data/blogData";
-import { waLink } from "@/data/catalog";
+import { waLink, PHONE_PRIMARY } from "@/data/catalog";
 import { breadcrumbLd, faqLd } from "@/lib/schema";
-import { SITE_NAME, SITE_URL, absoluteUrl } from "@/lib/site";
+import { SITE_URL, absoluteUrl } from "@/lib/site";
 import {
   LuCalendar as Calendar,
   LuClock as Clock,
@@ -23,6 +23,7 @@ import {
   LuLightbulb as Lightbulb,
   LuChevronRight as ChevronRight,
   LuHouse as HomeIcon,
+  LuPhone as Phone,
 } from "react-icons/lu";
 
 export function generateStaticParams() {
@@ -180,11 +181,19 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               {idx === 1 && (
                 <aside className="mt-10 rounded-[1.75rem] bg-forest p-5 text-white bg-stone-grain sm:p-7">
                   <p className="font-heading text-lg font-bold uppercase tracking-wide">Need this stone for your project?</p>
-                  <p className="mt-1.5 text-sm text-white/75">Send your requirement and get a free quote with samples.</p>
-                  <div className="mt-4 flex flex-col gap-3 sm:flex-row">
+                  <p className="mt-1.5 text-sm text-white/75">Send your requirement and get a free quarry-direct quote with samples.</p>
+                  <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                     <EnquiryButton variant="gold" cta={`Blog inline: ${post.slug}`} product={post.title}>Get a Free Quote</EnquiryButton>
-                    <Button href={waLink(`Hello Dholpurstones.com, I read "${post.title}" and would like to enquire.`)} variant="whatsapp">
+                    <Button
+                      href={waLink(
+                        `Hello Dholpurstones.com, I read "${post.title}" (/blog/${post.slug}) regarding ${topic} and want factory rates & samples.`
+                      )}
+                      variant="whatsapp"
+                    >
                       <WhatsAppIcon className="h-4 w-4 fill-current" size={16} />WhatsApp Us
+                    </Button>
+                    <Button href="tel:+919414945457" variant="outline-light">
+                      <Phone className="h-4 w-4" />Call {PHONE_PRIMARY}
                     </Button>
                   </div>
                 </aside>
@@ -193,6 +202,21 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           ))}
 
           <p className="mt-10 rounded-2xl bg-white p-5 text-[16px] font-medium leading-[1.8] text-ink/90 shadow-sm">{post.content.conclusion}</p>
+
+          <nav aria-label="Direct Quarry Pages" className="mt-8 rounded-2xl border border-gold/30 bg-white p-5">
+            <p className="font-heading text-xs font-bold uppercase tracking-[0.14em] text-gold-deep">
+              Explore Direct Sourcing &amp; Product Hubs
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Link href="/dholpur-stone-dealers" className="rounded-full border border-forest/15 bg-ivory px-3.5 py-1.5 text-xs font-bold text-ink hover:border-gold hover:text-forest">Dholpur Stone Dealers</Link>
+              <Link href="/dholpur-stone-dealers-in-delhi" className="rounded-full border border-forest/15 bg-ivory px-3.5 py-1.5 text-xs font-bold text-ink hover:border-gold hover:text-forest">Dealers in Delhi NCR</Link>
+              <Link href="/dholpur-stone-supplier" className="rounded-full border border-forest/15 bg-ivory px-3.5 py-1.5 text-xs font-bold text-ink hover:border-gold hover:text-forest">Wholesale Stone Supplier</Link>
+              <Link href="/dholpur-stone-manufacturers" className="rounded-full border border-forest/15 bg-ivory px-3.5 py-1.5 text-xs font-bold text-ink hover:border-gold hover:text-forest">Stone Manufacturers India</Link>
+              <Link href="/dholpur-red-sandstone" className="rounded-full border border-forest/15 bg-ivory px-3.5 py-1.5 text-xs font-bold text-ink hover:border-gold hover:text-forest">Dholpur Red Sandstone</Link>
+              <Link href="/sandstone" className="rounded-full border border-forest/15 bg-ivory px-3.5 py-1.5 text-xs font-bold text-ink hover:border-gold hover:text-forest">All Sandstone Varieties</Link>
+              <Link href="/contact" className="rounded-full border border-gold/40 bg-gold/15 px-3.5 py-1.5 text-xs font-bold text-forest hover:bg-gold">Contact Us ({PHONE_PRIMARY})</Link>
+            </div>
+          </nav>
 
           <section id="faqs" className="mt-12 scroll-mt-28">
             <h2 className="font-heading text-xl font-bold tracking-wide text-ink sm:text-2xl">Frequently Asked Questions</h2>
@@ -224,8 +248,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               <p className="mt-1.5 text-sm text-white/75">Mine-direct pricing for {topic.toLowerCase()} and more.</p>
               <div className="mt-4 grid gap-2.5">
                 <EnquiryButton variant="gold" className="w-full" cta={`Blog sidebar: ${post.slug}`} product={post.title}>Request a Quote</EnquiryButton>
-                <Button href={waLink(`Hello Dholpurstones.com, I would like to enquire about ${topic}.`)} variant="whatsapp" className="w-full">
+                <Button
+                  href={waLink(
+                    `Hello Dholpurstones.com, I read "${post.title}" (/blog/${post.slug}) and would like to enquire about ${topic}.`
+                  )}
+                  variant="whatsapp"
+                  className="w-full"
+                >
                   <WhatsAppIcon className="h-4 w-4 fill-current" size={16} />WhatsApp Us
+                </Button>
+                <Button href="tel:+919414945457" variant="outline-light" className="w-full">
+                  <Phone className="h-4 w-4" />Call {PHONE_PRIMARY}
                 </Button>
               </div>
             </div>
@@ -252,7 +285,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
       </section>
 
-      <CtaBand title="Ready To Choose Your Stone?" text="Share your requirement and our team replies with samples and a quote." topic={topic} cta={`Blog bottom band: ${post.slug}`} />
+      <CtaBand
+        title="Ready To Choose Your Stone?"
+        text="Share your requirement and our team replies with samples and a quote."
+        topic={`${topic} (from article: ${post.title})`}
+        cta={`Blog bottom band: ${post.slug}`}
+      />
 
       <JsonLd
         data={[

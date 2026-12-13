@@ -760,7 +760,7 @@ export const BLOG_POSTS: BlogPost[] = [
       experience: "35+ Years Quarrying & Architectural Heritage",
       avatar: "/assets/crest-1953.jpg",
     },
-    featuredImage: "/assets/products/dholpur_chocolate_teakwood.jpg",
+    featuredImage: "/assets/products/dholpur_chocolate_teakwood.jpeg",
     imageAlt: "Dholpur Chocolate Teakwood sandstone displaying natural swirling wood-grain striations and warm brown tones",
     tags: ["Chocolate Sandstone", "Teakwood Sandstone", "Accent Walls", "Natural Wood Grain", "Interior Architecture"],
     keyTakeaways: [

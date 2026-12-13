@@ -18,4 +18,6 @@ const res = await fetch("https://api.indexnow.org/indexnow", {
   headers: { "Content-Type": "application/json; charset=utf-8" },
   body: JSON.stringify({ host: new URL(site).host, key, keyLocation: `${site}/${key}.txt`, urlList }),
 });
-console.log(`IndexNow: submitted ${urlList.length} URLs → HTTP ${res.status}`);
+const body = await res.text();
+console.log(`IndexNow: submitted ${urlList.length} URLs → HTTP ${res.status}${body ? ` (${body})` : ""}`);
+if (!res.ok) process.exit(1);

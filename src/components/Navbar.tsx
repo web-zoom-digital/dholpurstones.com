@@ -50,12 +50,14 @@ interface NavItem {
 const navItems: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Products", href: "/products", mega: true },
-  { label: "Luxry Farm House & Gardens", href: "/farmhouse-gardens" },
+  { label: "Luxury Farm House & Gardens", href: "/farmhouse-gardens" },
   { label: "Projects", href: "/projects" },
   {
     label: "Company",
     children: [
       { label: "About Us", href: "/about", desc: "Our story since 1953" },
+      { label: "Direct Quarry Dealers", href: "/dholpur-stone-dealers", desc: "Authorized mine-direct dealer desk" },
+      { label: "Delhi NCR Supply", href: "/dholpur-stone-dealers-in-delhi", desc: "4–5 hr direct highway dispatch" },
       { label: "Our Strength", href: "/about#strength", desc: "Mines, factory and export reach" },
       { label: "Why Choose Us", href: "/about#why-choose", desc: "Direct quarry advantage" },
     ],

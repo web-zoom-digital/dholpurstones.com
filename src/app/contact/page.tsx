@@ -35,7 +35,7 @@ const cards = [
     icon: WhatsAppIcon,
     label: "WhatsApp",
     value: PHONE_PRIMARY,
-    href: waLink("Hello Dholpurstones.com, I would like to enquire about natural stone."),
+    href: waLink("Hello Dholpurstones.com, I visited your Contact page (/contact) and would like a direct quote for natural stone."),
     note: "Fastest reply",
     green: true,
   },
