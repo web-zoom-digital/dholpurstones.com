@@ -8,6 +8,7 @@ import GardenSection from "@/components/home/GardenSection";
 import ArticlesSection from "@/components/home/ArticlesSection";
 import SemiPreciousSection from "@/components/home/SemiPreciousSection";
 import ExclusiveSection from "@/components/home/ExclusiveSection";
+import UltraLuxurySection from "@/components/home/UltraLuxurySection";
 import WhyUs from "@/components/home/WhyUs";
 import ProjectsSection from "@/components/home/ProjectsSection";
 import FaqSection from "@/components/FaqSection";
@@ -30,6 +31,7 @@ export default function Home() {
       <ArticlesSection />
       <SemiPreciousSection />
       <ExclusiveSection />
+      <UltraLuxurySection />
       <WhyUs />
       <ProjectsSection />
       <FaqSection faqs={generalFaqs} />

@@ -36,6 +36,7 @@ const nextConfig: NextConfig = {
       { source: "/stone-article-manmade/:path*", headers: imageCacheHeaders },
       { source: "/white-series-dolphur-color/:path*", headers: imageCacheHeaders },
       { source: "/grey-marble/:path*", headers: imageCacheHeaders },
+      { source: "/ultra-luxury/:path*", headers: imageCacheHeaders },
     ];
   },
 

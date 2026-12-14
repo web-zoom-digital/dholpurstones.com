@@ -20,6 +20,7 @@ import {
   LuMapPin as MapPin,
   LuMessageSquareText,
 } from "react-icons/lu";
+import { IoDiamondOutline as LuxuryDiamond } from "react-icons/io5";
 import WhatsAppIcon from "./WhatsAppIcon";
 import EnquiryButton from "./ui/EnquiryButton";
 import { categories, waLink, EMAIL, type CategoryId } from "@/data/catalog";
@@ -31,6 +32,7 @@ const categoryIcons: Record<CategoryId, React.ComponentType<{ className?: string
   "stone-articles": Hammer,
   "semi-precious": Gem,
   "exclusive-imported": Crown,
+  "ultra-luxury": LuxuryDiamond,
 };
 
 interface NavLink {

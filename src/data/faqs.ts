@@ -143,3 +143,22 @@ export const semiPreciousFaqs: Faq[] = [
     a: "Yes. Share your dimensions and finish requirement for a quote.",
   },
 ];
+
+export const ultraLuxuryFaqs: Faq[] = [
+  {
+    q: "What are Ultra Luxury backlit stone islands and tables?",
+    a: "Our Ultra Luxury collection features bespoke, sculptural monolithic dining islands, bar counters and feature surfaces crafted from translucent crystal and semi-precious mineral slabs with integrated warm or cool LED backlighting.",
+  },
+  {
+    q: "Which colour editions are available in Ultra Luxury Products?",
+    a: "Our signature editions focus on Royal Blue / Ice-Blue and Champagne Light Yellow translucent crystal finishes, alongside bespoke custom mineral tones made to order.",
+  },
+  {
+    q: "Can Ultra Luxury islands be customized to exact room dimensions?",
+    a: "Yes. Every dining island, kitchen waterfall counter and bar top is fabricated to your exact architectural dimensions, edge profile (natural raw sculpted edge or bevel-polished), and lighting specification.",
+  },
+  {
+    q: "Do you supply LED lighting integration and export crating?",
+    a: "Yes. We provide pre-engineered translucent diffuser backing suitable for LED illumination and ship across India and internationally in custom foam-lined ISPM-15 wooden crates.",
+  },
+];

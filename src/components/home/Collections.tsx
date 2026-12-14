@@ -13,6 +13,7 @@ import {
   LuMountain as Mountain,
   LuTrees as Trees,
 } from "react-icons/lu";
+import { IoDiamondOutline as LuxuryDiamond } from "react-icons/io5";
 import { categories, type CategoryId } from "@/data/catalog";
 
 const LUXURY_EASE = [0.16, 1, 0.3, 1] as const;
@@ -75,6 +76,10 @@ const CARD_META: Record<
   "exclusive-imported": {
     objectPosition: "object-center",
     icon: Crown,
+  },
+  "ultra-luxury": {
+    objectPosition: "object-center",
+    icon: LuxuryDiamond,
   },
 };
 
@@ -360,11 +365,13 @@ export default function Collections() {
             const meta = CARD_META[cat.id];
             const BadgeIcon = meta.icon;
             const fromLeft = idx % 2 === 0;
+            const isFullWidthTail =
+              idx === categories.length - 1 && categories.length % 2 === 1;
 
             return (
               <motion.article
                 key={cat.id}
-                className="w-full"
+                className={`w-full ${isFullWidthTail ? "col-span-2 lg:col-span-3" : ""}`}
                 variants={makeCardVariants(fromLeft, prefersReducedMotion)}
               >
                 <motion.div
@@ -375,7 +382,11 @@ export default function Collections() {
                   <Link
                     href={cat.href}
                     aria-label={`${cat.name} — ${cat.blurb}`}
-                    className="group relative block aspect-[5/7] w-full overflow-hidden rounded-[18px] border border-[#C5A15A]/55 bg-[#103D30] shadow-[0_18px_38px_-14px_rgba(16,61,48,0.42),0_8px_20px_-10px_rgba(138,104,41,0.22)] transition-[border-color,box-shadow] duration-500 hover:border-[#C5A15A] hover:shadow-[0_30px_58px_-16px_rgba(16,61,48,0.58)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#103D30] sm:aspect-[23/20] sm:rounded-[20px]"
+                    className={`group relative block w-full overflow-hidden rounded-[18px] border border-[#C5A15A]/55 bg-[#103D30] shadow-[0_18px_38px_-14px_rgba(16,61,48,0.42),0_8px_20px_-10px_rgba(138,104,41,0.22)] transition-[border-color,box-shadow] duration-500 hover:border-[#C5A15A] hover:shadow-[0_30px_58px_-16px_rgba(16,61,48,0.58)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#103D30] sm:rounded-[20px] ${
+                      isFullWidthTail
+                        ? "aspect-[16/10] sm:aspect-[23/11] lg:aspect-[24/8]"
+                        : "aspect-[5/7] sm:aspect-[23/20]"
+                    }`}
                   >
                     {/* High-Resolution Genuine Product Photograph */}
                     <Image

@@ -70,6 +70,11 @@ const ROUTE_INTENTS: Record<string, PageIntentInfo> = {
     whatsappMessage:
       "Hello Dholpurstones.com, I am enquiring about imported White Marble collections (Statuario, Calacatta, Carrara). Please share slab photos and quotes.",
   },
+  "/ultra-luxury": {
+    label: "Ultra Luxury Products",
+    whatsappMessage:
+      "Hello Dholpurstones.com, I am enquiring about your Ultra Luxury Products (Blue & Light Yellow backlit translucent crystal islands & tables). Please share availability, custom sizing and pricing.",
+  },
   "/products": {
     label: "All Stone Products",
     whatsappMessage:

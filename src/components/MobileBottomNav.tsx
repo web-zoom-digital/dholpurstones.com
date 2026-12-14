@@ -32,6 +32,7 @@ const tabs = [
         "/articles",
         "/semi-precious",
         "/exclusive-imported",
+        "/ultra-luxury",
         "/dholpur-stone-",
         "/dholpur-red-sandstone",
       ].some((r) => p.startsWith(r)),

@@ -54,7 +54,7 @@ export default function ProductsPage() {
         eyebrow="Mine To Export"
         title="Our Products &"
         accent="Collections"
-        description="Six handcrafted natural stone collections, one trusted source. Choose a category to see colours, varieties and details."
+        description="Seven handcrafted natural stone collections, one trusted source. Choose a category to see colours, varieties and details."
         image="/assets/hero-quarry.jpg"
         crumbs={[{ label: "Products" }]}
       >

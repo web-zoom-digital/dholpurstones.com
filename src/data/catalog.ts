@@ -26,7 +26,8 @@ export type CategoryId =
   | "farmhouse-gardens"
   | "stone-articles"
   | "semi-precious"
-  | "exclusive-imported";
+  | "exclusive-imported"
+  | "ultra-luxury";
 
 export interface Category {
   id: CategoryId;
@@ -642,6 +643,44 @@ export const exoticMarbleVarieties: MarbleVariety[] = [
   { name: "Golden Macaubus", image: "/white-series-dolphur-color/golden-macaubus.png" },
 ];
 
+/* ───────────────────────── Ultra Luxury Products ───────────────────────── */
+export const ultraLuxurySubs: SubCategory[] = [
+  {
+    id: "blue",
+    name: "Blue Edition",
+    note: "Backlit sapphire-blue translucent crystal & agate dining islands with natural sculpted raw edges.",
+    image: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.21 PM.jpeg",
+    href: "/ultra-luxury#blue",
+  },
+  {
+    id: "light-yellow",
+    name: "Light Yellow Edition",
+    note: "Warm champagne light-yellow backlit translucent stone island tables with luminous amber depth.",
+    image: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.22 PM (1).jpeg",
+    href: "/ultra-luxury#light-yellow",
+  },
+];
+
+/** Every ultra-luxury backlit stone creation in /public/ultra-luxury, used on /ultra-luxury. */
+export const ultraLuxuryGallery: { src: string; alt: string }[] = [
+  {
+    src: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.21 PM.jpeg",
+    alt: "Royal Blue backlit translucent crystal island dining table with sculpted natural raw-cut edge in luxury residence",
+  },
+  {
+    src: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.22 PM (1).jpeg",
+    alt: "Champagne Light Yellow backlit translucent stone dining island table with warm amber glow",
+  },
+  {
+    src: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.23 PM.jpeg",
+    alt: "Arctic Ice-Blue backlit translucent crystal kitchen island waterfall designs",
+  },
+  {
+    src: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.22 PM.jpeg",
+    alt: "Imperial Rose translucent backlit crystal bar counter with raw chiseled edge",
+  },
+];
+
 /* ───────────────────────── Master category list ───────────────────────── */
 export const categories: Category[] = [
   {
@@ -699,6 +738,16 @@ export const categories: Category[] = [
     image: "/assets/blog/bookmatched-marble-feature-wall.jpg",
     badge: "Marble & Imports",
     subs: exclusiveSubs,
+  },
+  {
+    id: "ultra-luxury",
+    name: "Ultra Luxury Products",
+    footerName: "Ultra Luxury Products",
+    href: "/ultra-luxury",
+    blurb: "Bespoke backlit translucent crystal dining islands, bar counters and sculpted statement tables in Blue & Light Yellow editions.",
+    image: "/ultra-luxury/WhatsApp Image 2026-12-13 at 9.10.21 PM.jpeg",
+    badge: "Ultra Luxury",
+    subs: ultraLuxurySubs,
   },
 ];
 

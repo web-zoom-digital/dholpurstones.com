@@ -20,6 +20,7 @@ const pages: { path: string; priority: number; freq: MetadataRoute.Sitemap[numbe
   { path: "/semi-precious", priority: 0.85, freq: "weekly" },
   { path: "/exclusive-imported", priority: 0.85, freq: "weekly" },
   { path: "/exclusive-imported/white-marble", priority: 0.8, freq: "monthly" },
+  { path: "/ultra-luxury", priority: 0.9, freq: "weekly" },
   { path: "/projects", priority: 0.9, freq: "monthly" },
   { path: "/about", priority: 0.85, freq: "monthly" },
   { path: "/contact", priority: 0.9, freq: "monthly" },
